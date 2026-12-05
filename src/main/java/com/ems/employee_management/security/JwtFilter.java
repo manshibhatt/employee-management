@@ -34,6 +34,7 @@ public class JwtFilter extends OncePerRequestFilter {
         String path = request.getServletPath();
         if (path.equals("/api/auth/register") || path.equals("/api/auth/login")) {
             filterChain.doFilter(request, response);
+//            Continue processing this request. Pass it to the next filter.
             return;
         }
 
@@ -65,3 +66,16 @@ public class JwtFilter extends OncePerRequestFilter {
         filterChain.doFilter(request, response);
     }
 }
+
+//SecurityContextHolder
+//
+//
+//Think of it as a place where Spring Security keeps the authentication information for the current request.
+//
+//It contains a SecurityContext, which contains an Authentication object.
+//
+//This is what the following code does:
+//        SecurityContextHolder.getContext().getAuthentication()
+//
+//
+//It retrieves the existing authentication information.

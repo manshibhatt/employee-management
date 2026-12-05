@@ -31,6 +31,10 @@ public class GlobalExceptionHandler {
         error.put("message", ex.getReason() == null ? "Request failed" : ex.getReason());
         return ResponseEntity.status(ex.getStatusCode()).body(error);
     }
+//
+//    - 400 BAD REQUEST
+//- 404 NOT FOUND
+//- 409 CONFLICT
 
     @ExceptionHandler(AccessDeniedException.class)
     public ResponseEntity<Map<String, Object>> handleAccessDenied(AccessDeniedException ex) {
@@ -49,6 +53,17 @@ public class GlobalExceptionHandler {
         error.put("message", "Something went wrong: " + ex.getMessage());
         return new ResponseEntity<>(error, HttpStatus.INTERNAL_SERVER_ERROR);
     }
+
+//    {
+//        "name": "",
+//            "email": "invalid-email",
+//            "salary": null
+//    }1. Spring receives the request.
+//            2. It converts the JSON into an EmployeeDTO.
+//3. @Valid triggers validation.
+//            4. The validation rules are checked.
+//5. Some fields fail validation.
+//            6. Spring throws MethodArgumentNotValidException.
 
     @ExceptionHandler(org.springframework.web.bind.MethodArgumentNotValidException.class)
     public ResponseEntity<Map<String, Object>> handleValidationErrors(
@@ -73,5 +88,7 @@ public class GlobalExceptionHandler {
         error.put("message", ex.getMessage());
         return new ResponseEntity<>(error, HttpStatus.CONFLICT);
     }
+
+    //updating deleted employee
 
 }

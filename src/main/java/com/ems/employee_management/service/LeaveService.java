@@ -20,6 +20,8 @@ import java.util.List;
 
 @Service
 public class LeaveService {
+
+    //these are dependencies
     private final LeaveRequestRepository leaveRequestRepository;
     private final LeaveTypeRepository leaveTypeRepository;
     private final UserRepository userRepository;

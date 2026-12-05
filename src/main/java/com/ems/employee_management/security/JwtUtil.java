@@ -19,7 +19,7 @@ public class JwtUtil {
                 .issuedAt(new Date())
                 .expiration(new Date(System.currentTimeMillis() + EXPIRATION_TIME))
                 .signWith(secretKey)
-                .compact();
+                .compact(); //converts jwt to string
     }
 
     public String extractUsername(String token) {
