@@ -1,0 +1,29 @@
+.theme-toggle {
+  height: 30px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 0 9px;
+  border: 1px solid #edecf0;
+  border-radius: 6px;
+  background: #fff;
+  color: #777582;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.theme-toggle:hover {
+  background: #f5f3fc;
+  color: #6d5ac6;
+}
+.login-theme-toggle {
+  position: absolute;
+  top: 26px;
+  right: 28px;
+  height: 34px;
+  padding: 0 11px;
+}
+.login-form-side {
+  position: relative;
+}

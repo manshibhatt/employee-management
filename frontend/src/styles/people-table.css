@@ -1,0 +1,16 @@
+/* Slightly larger type in the People table for easier scanning. */
+.team-section thead th {
+  font-size: 10px;
+}
+.team-section tbody td {
+  font-size: 11px;
+}
+.team-section .person-info b {
+  font-size: 11px;
+}
+.team-section .person-info small {
+  font-size: 10px;
+}
+.team-section .department-pill {
+  font-size: 10px;
+}

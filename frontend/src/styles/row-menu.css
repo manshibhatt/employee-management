@@ -1,0 +1,14 @@
+/* Keep employee actions readable inside the table's nowrap layout. */
+.row-menu {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  width: 150px;
+  white-space: normal;
+}
+.row-menu button {
+  display: block;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.35;
+}

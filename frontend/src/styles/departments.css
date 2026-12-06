@@ -1,0 +1,142 @@
+.department-view {
+  background: #fff;
+  border: 1px solid #eeedf1;
+  border-radius: 10px;
+  min-height: 265px;
+  overflow: hidden;
+}
+.department-view > .section-heading {
+  border-bottom: 1px solid #f0eef3;
+}
+.department-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 13px;
+  padding: 17px;
+}
+.department-card {
+  min-height: 154px;
+  border: 1px solid #eeedf1;
+  border-radius: 9px;
+  padding: 15px;
+  transition:
+    transform 0.16s,
+    box-shadow 0.16s;
+}
+.department-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px #29263c0c;
+}
+.department-card-top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.department-card-top .dept-icon {
+  height: 31px;
+  width: 31px;
+  border-radius: 8px;
+}
+.dept-id {
+  font-size: 9px;
+  letter-spacing: 0.8px;
+  color: #aaa8b2;
+  font-weight: 700;
+}
+.department-card h3 {
+  font:
+    700 14px Manrope,
+    sans-serif;
+  letter-spacing: -0.3px;
+  color: #302e3b;
+  margin: 14px 0 3px;
+}
+.department-card > p {
+  font-size: 10px;
+  color: #9997a3;
+  margin: 0;
+}
+.department-members {
+  display: flex;
+  align-items: center;
+  margin-top: 15px;
+  min-height: 27px;
+}
+.department-members .person-avatar {
+  height: 26px;
+  width: 26px;
+  border: 2px solid white;
+  border-radius: 50%;
+  font-size: 7px;
+  margin-right: -5px;
+}
+.more-members {
+  margin-left: 8px;
+  height: 24px;
+  min-width: 24px;
+  padding: 0 5px;
+  border-radius: 14px;
+  background: #f1eff9;
+  color: #7462c5;
+  display: grid;
+  place-items: center;
+  font-size: 9px;
+  font-weight: 600;
+}
+.no-members {
+  font-size: 9px;
+  color: #aaa8b2;
+}
+.department-empty {
+  min-height: 250px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  color: #9997a2;
+}
+.department-empty b {
+  font-size: 13px;
+  color: #555360;
+  margin-top: 8px;
+}
+.department-empty > span {
+  font-size: 10px;
+  margin-top: 4px;
+}
+.department-loading {
+  height: 170px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  color: #9997a2;
+  font-size: 12px;
+}
+.department-modal > .field-label {
+  margin-top: 16px;
+}
+.department-people-link {
+  width: 100%;
+  margin-top: 13px;
+  padding: 8px 0 0;
+  border: 0;
+  border-top: 1px solid #f0eef3;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #7160c2;
+  font-size: 10px;
+  font-weight: 600;
+  text-align: left;
+}
+.department-people-link:hover {
+  color: #5441aa;
+}
+.department-people-link svg {
+  transition: transform 0.15s;
+}
+.department-people-link:hover svg {
+  transform: translateX(2px);
+}

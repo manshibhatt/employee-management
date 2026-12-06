@@ -1,0 +1,10 @@
+/* Import order matters: later files override earlier ones. */
+@import './base.css';
+@import './departments.css';
+@import './employee-and-leaves.css';
+@import './theme-toggle.css';
+@import './dark-theme.css';
+@import './people-table.css';
+@import './attendance.css';
+@import './accounts.css';
+@import './row-menu.css';
