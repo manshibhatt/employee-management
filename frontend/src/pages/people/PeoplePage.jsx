@@ -2,7 +2,6 @@ import { useMemo, useState } from 'react'
 import {
   BriefcaseBusiness,
   Building2,
-  ChevronDown,
   ChevronLeft,
   ChevronRight,
   MoreHorizontal,
@@ -70,9 +69,6 @@ function EmployeeRow({
 }) {
   return (
     <tr>
-      <td>
-        <input type="checkbox" aria-label={`Select ${person.firstName}`} />
-      </td>
       <td>
         <div className="person-cell">
           <div className={`person-avatar ${AVATAR_PALETTE[colorIndex % AVATAR_PALETTE.length]}`}>
@@ -210,9 +206,6 @@ export default function PeoplePage({
             </div>
             <p>Everyone who makes your team great.</p>
           </div>
-          <button className="filter-button">
-            <span className="status-dot" /> All members <ChevronDown size={15} />
-          </button>
         </div>
 
         <DepartmentStrip
@@ -235,13 +228,9 @@ export default function PeoplePage({
                 setPage(1)
               }}
             />
-            <kbd>⌘ K</kbd>
           </div>
           <button className="toolbar-filter" onClick={resetFilters}>
             <Settings2 size={15} /> Filters{filtersActive && <span className="filter-active" />}
-          </button>
-          <button className="toolbar-more" aria-label="More options">
-            <MoreHorizontal size={18} />
           </button>
         </div>
 
@@ -249,9 +238,6 @@ export default function PeoplePage({
           <table>
             <thead>
               <tr>
-                <th>
-                  <input type="checkbox" aria-label="Select all people" />
-                </th>
                 <SortHead label="NAME" sortKey="firstName" sort={sort} setSort={setSort} />
                 <SortHead label="DEPARTMENT" sortKey="department" sort={sort} setSort={setSort} />
                 <SortHead label="EMAIL ADDRESS" sortKey="email" sort={sort} setSort={setSort} />
@@ -262,7 +248,7 @@ export default function PeoplePage({
             <tbody>
               {loading ? (
                 <tr>
-                  <td colSpan="6" className="empty-state">
+                  <td colSpan="5" className="empty-state">
                     <Spinner /> Loading your people...
                   </td>
                 </tr>
@@ -287,7 +273,7 @@ export default function PeoplePage({
               )}
               {!loading && visible.length === 0 && (
                 <tr>
-                  <td colSpan="6" className="empty-state">
+                  <td colSpan="5" className="empty-state">
                     <EmptyIcon icon={Users} />
                     <b>{employees.length ? 'No people found' : 'Your team starts here'}</b>
                     <span>

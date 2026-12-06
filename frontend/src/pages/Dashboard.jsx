@@ -5,7 +5,6 @@ import { SESSION_EXPIRED_MESSAGE } from '../api/client'
 import { departmentsApi } from '../api/departments'
 import { employeesApi } from '../api/employees'
 import { leavesApi } from '../api/leaves'
-import PageFooter from '../components/layout/PageFooter'
 import PageHeading from '../components/layout/PageHeading'
 import Sidebar from '../components/layout/Sidebar'
 import Topbar from '../components/layout/Topbar'
@@ -442,7 +441,6 @@ export default function Dashboard({ theme, setTheme, onSignOut }) {
           {renderHeading()}
           <ErrorBanner message={error} onDismiss={() => setError('')} />
           {renderView()}
-          <PageFooter />
         </div>
       </main>
 

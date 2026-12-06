@@ -20,11 +20,11 @@
   gap: 12px;
   min-height: 39px;
   color: #777582;
-  font-size: 12px;
+  font-size: 14px;
   margin-right: auto;
 }
 .attendance-status .leave-status {
-  font-size: 10px;
+  font-size: 13px;
 }
 .attendance-controls .primary-button,
 .attendance-controls .secondary-button {

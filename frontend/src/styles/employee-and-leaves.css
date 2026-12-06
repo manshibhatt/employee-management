@@ -4,14 +4,14 @@
   background: transparent;
   color: #3e3c49;
   text-align: left;
-  font-size: 10px;
+  font-size: 13px;
 }
 .person-name-link:hover {
   color: #6853c7;
   text-decoration: underline;
 }
 .field-help {
-  font-size: 9px;
+  font-size: 12px;
   color: #9997a3;
   font-weight: 400;
 }
@@ -23,7 +23,7 @@
   border: 0;
   background: transparent;
   color: #8170cf;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 600;
   margin-bottom: 14px;
 }
@@ -40,7 +40,7 @@
 .employee-hero-avatar {
   height: 56px;
   width: 56px;
-  font-size: 16px;
+  font-size: 17px;
   border-radius: 15px;
 }
 .employee-hero-info {
@@ -56,7 +56,7 @@
   color: #302e3b;
 }
 .employee-hero-info p {
-  font-size: 12px;
+  font-size: 14px;
   color: #8e8b99;
   margin: 0;
 }
@@ -94,13 +94,13 @@
 }
 .detail-panel-heading h2 {
   font:
-    700 13px Manrope,
+    700 15px Manrope,
     sans-serif;
   color: #302e3b;
   margin: 0;
 }
 .detail-panel-heading p {
-  font-size: 10px;
+  font-size: 13px;
   color: #9997a3;
   margin: 4px 0 0;
 }
@@ -117,14 +117,14 @@
   border-bottom: 1px solid #f4f3f6;
 }
 .detail-field span {
-  font-size: 9px;
+  font-size: 12px;
   color: #aaa8b2;
   text-transform: uppercase;
   letter-spacing: 0.55px;
   font-weight: 600;
 }
 .detail-field b {
-  font-size: 12px;
+  font-size: 14px;
   color: #565461;
   font-weight: 500;
   overflow-wrap: anywhere;
@@ -161,14 +161,14 @@
 .leave-page-heading p {
   margin: 0;
   color: #9997a3;
-  font-size: 12px;
+  font-size: 14px;
 }
 .leave-total {
   display: flex;
   align-items: center;
   gap: 6px;
   color: #7664c9;
-  font-size: 12px;
+  font-size: 14px;
   background: #f0edfb;
   padding: 8px 10px;
   border-radius: 7px;
@@ -196,7 +196,7 @@
   border-radius: 6px;
   padding: 9px;
   outline: none;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 400;
 }
 .leave-reason textarea:focus {
@@ -212,7 +212,7 @@
   border-top: 1px solid #f0eef3;
 }
 .leave-submit-row > span {
-  font-size: 10px;
+  font-size: 13px;
   color: #9997a3;
 }
 .leave-list-panel {
@@ -251,13 +251,13 @@
   gap: 8px;
 }
 .leave-request-title > b {
-  font-size: 12px;
+  font-size: 14px;
   color: #454350;
 }
 .leave-status {
   padding: 3px 7px;
   border-radius: 10px;
-  font-size: 7px;
+  font-size: 10px;
   font-weight: 700;
   letter-spacing: 0.35px;
 }
@@ -278,7 +278,7 @@
   gap: 9px;
   margin-top: 5px;
   color: #898793;
-  font-size: 9px;
+  font-size: 12px;
 }
 .leave-dates span + span:before {
   content: '·';
@@ -288,13 +288,13 @@
 .leave-request-main p {
   margin: 6px 0 0;
   color: #777582;
-  font-size: 10px;
+  font-size: 13px;
   line-height: 1.5;
 }
 .decision-note {
   margin-top: 6px;
   color: #93909e;
-  font-size: 9px;
+  font-size: 12px;
 }
 .leave-decision-actions {
   display: flex;
@@ -307,7 +307,7 @@
   border-radius: 5px;
   padding: 6px 8px;
   background: white;
-  font-size: 9px;
+  font-size: 12px;
   font-weight: 600;
   color: #55906a;
 }
@@ -333,11 +333,11 @@
   color: #9f92dd;
 }
 .leave-empty b {
-  font-size: 12px;
+  font-size: 14px;
   color: #615f6b;
 }
 .leave-empty span {
-  font-size: 10px;
+  font-size: 13px;
 }
 .leave-page > .error-banner {
   margin-top: 0;
@@ -401,6 +401,6 @@
   border-radius: 8px;
   background: #fffaf0;
   color: #80672e;
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.55;
 }

@@ -14,7 +14,7 @@
   border-radius: 7px;
   background: #faf9ff;
   color: #6e6689;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.5;
 }
 .account-tip svg {
@@ -28,7 +28,7 @@
   height: 66px;
 }
 .account-table td {
-  font-size: 12px;
+  font-size: 14px;
 }
 .account-username {
   display: flex;
@@ -37,12 +37,12 @@
 }
 .account-username b {
   color: #44424f;
-  font-size: 12px;
+  font-size: 14px;
 }
 .account-username small,
 .account-self-note {
   color: #9997a3;
-  font-size: 10px;
+  font-size: 13px;
 }
 .account-role-badge {
   display: inline-flex;
@@ -50,7 +50,7 @@
   border-radius: 12px;
   background: #f1eefc;
   color: #6f5ac9;
-  font-size: 10px;
+  font-size: 13px;
   font-weight: 600;
 }
 .account-role-badge.approver {
@@ -59,7 +59,7 @@
 }
 .account-link-status {
   color: #777582;
-  font-size: 11px;
+  font-size: 13px;
 }
 .account-role-select {
   min-width: 145px;
@@ -68,7 +68,7 @@
   border-radius: 6px;
   background: #fff;
   color: #5d5b68;
-  font-size: 11px;
+  font-size: 13px;
 }
 .account-self-note {
   display: block;
@@ -80,14 +80,14 @@
   border-radius: 6px;
   background: #fff0f0;
   color: #a34f54;
-  font-size: 11px;
+  font-size: 13px;
 }
 .account-link-note {
   margin: 0;
   padding: 13px 18px;
   border-top: 1px solid #f0eef3;
   color: #85838f;
-  font-size: 11px;
+  font-size: 13px;
 }
 .account-link-note b {
   color: #5e4daf;

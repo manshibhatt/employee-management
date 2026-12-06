@@ -26,7 +26,7 @@ src/
 │   ├── LoginPage.jsx
 │   ├── people/  departments/  accounts/  employee/  attendance/  leaves/
 ├── components/
-│   ├── layout/              # Sidebar, Topbar, PageHeading, PageFooter, BrandLogo
+│   ├── layout/              # Sidebar, Topbar, PageHeading, BrandLogo
 │   ├── modals/              # Modal shell, EmployeeModal, DepartmentModal
 │   ├── leaves/              # LeaveRequestList (shared by leave and employee pages)
 │   └── ui/                  # Small reusable pieces: ErrorBanner, Toast, SortHead, …

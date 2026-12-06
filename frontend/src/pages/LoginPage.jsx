@@ -58,9 +58,6 @@ function LoginShowcase() {
           </span>
         </div>
       </div>
-      <div className="login-legal">
-        © 2024 PeopleOS <span>·</span> Built for better work
-      </div>
     </div>
   )
 }
@@ -154,9 +151,6 @@ export default function LoginPage({ onLogin, theme, setTheme }) {
             Your information is protected and secure
           </div>
         </form>
-        <div className="form-corner">
-          PEOPLE FIRST, ALWAYS <span>✳</span>
-        </div>
       </div>
     </div>
   )
